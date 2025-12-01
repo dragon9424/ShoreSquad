@@ -2,9 +2,7 @@
 // Interactive map, weather fetch, crew management
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Map placeholder (replace with real map API)
-    const map = document.getElementById('map');
-    map.textContent = 'Map loading...';
+    // ...existing code...
 
     // Weather fetch (replace with real API)
     const weather = document.getElementById('weather');
